@@ -16,28 +16,34 @@ msgstr ""
 "X-Crowdin-Language: en\n"
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/advancedResearchHasCompleted"
-msgstr "Advanced research has concluded too.\nWe implanted a microchip in their brains."
+msgstr "Advanced research has concluded too.\nWe implanted microchips in their brains."
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/aetherSuppliesMustNotInterrupt"
 msgstr "Aether supplies must not be interuppted.\nDefend the trucks."
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/basicResearchHasCompleted"
-msgstr "Basic research has succeeded. We have cracked their stealth.\nUse these scouts mounted with detectors to destroy the biomass base."
+msgstr "Basic research has succeeded. We have cracked their stealth.\nUse these scouts and siege units and carefully destroy the biomass base."
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/biomassInfectionBrokeOut"
 msgstr "Biomass infection broke out nearby,\nand is threteaning our research."
 
+msgid "unnatural/maps/proving_grounds/aether_must_flow/bonusContinueProtectingTrucks"
+msgstr "Bonus: continue protecting the trucks."
+
 msgid "unnatural/maps/proving_grounds/aether_must_flow/destroyBiomassHatcheries"
 msgstr "Destroy biomass hatcheries."
 
-msgid "unnatural/maps/proving_grounds/aether_must_flow/ensureAetherIsDelivered"
-msgstr "Ensure aether is delivered."
+msgid "unnatural/maps/proving_grounds/aether_must_flow/ensureAetherIsDeliveredProtectTrucks"
+msgstr "Ensure aether is delivered: protect the trucks."
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/hereAreSomeReinforcements"
 msgstr "Here are some reinforcements for you."
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/research"
 msgstr "Research: {0} %"
+
+msgid "unnatural/maps/proving_grounds/aether_must_flow/researchIsHalfwayDone"
+msgstr "Research is halfway done. Keep up the good work."
 
 msgid "unnatural/maps/proving_grounds/brainfryer/brainfryerConstruction"
 msgstr "Brainfryer construction: {0} %"
@@ -70,7 +76,7 @@ msgid "unnatural/maps/proving_grounds/disturbed_core/biomassHadStolenEquipment"
 msgstr "Biomass had stolen some equipment from our factories,\nand is integrating it in their genetic strain."
 
 msgid "unnatural/maps/proving_grounds/disturbed_core/destroyAllInhibitors"
-msgstr "Destroy all Inhibitors and Overlords."
+msgstr "Destroy all Inhibitors."
 
 msgid "unnatural/maps/proving_grounds/disturbed_core/emRadiationInEffect"
 msgstr "EM radiation in effect."
@@ -83,6 +89,9 @@ msgstr "The inhibitors charge has depleted.\nWe have control again."
 
 msgid "unnatural/maps/proving_grounds/disturbed_core/inhibitorsReachedFullCharge"
 msgstr "The inhibitors have reached full charge and are emiting EM radiation.\nWe have lost control of our units!"
+
+msgid "unnatural/maps/proving_grounds/disturbed_core/remainingInhibitors"
+msgstr "Remaining Inhibitors: {0}"
 
 msgid "unnatural/maps/proving_grounds/disturbed_core/theyHaveErectedInhibitor"
 msgstr "They have erected an Inhibitor. It is charging up.\nEven the mighty Chip knows not what that will do."

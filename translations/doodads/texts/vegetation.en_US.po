@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unnatural-worlds\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI\n"
-"PO-Revision-Date: 2026-10-18 01:26\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI\n"
 "Last-Translator: translations <translations@unnatural-worlds.com>\n"
 "Language-Team: English\n"
 "MIME-Version: 1.0\n"
@@ -14,8 +14,6 @@ msgstr ""
 "X-Crowdin-Project: unnatural-worlds\n"
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
-"X-Crowdin-File: /doodads/texts/vegetation.pot\n"
-"X-Crowdin-File-ID: 56\n"
 
 msgid "unnatural/doodads/vegetation/azure_helicup_tree.proto/description"
 msgstr "Tall spirals of cobalt foliage that catch wind currents to spread spores."
@@ -53,17 +51,17 @@ msgstr "Hollow trunk vents warm vapors from deep root fermentation."
 msgid "unnatural/doodads/vegetation/chimney_tree.proto/title"
 msgstr "Chimney tree"
 
-msgid "unnatural/doodads/vegetation/claws_stump.proto/description"
-msgstr "A severed trunk with jagged branches that resemble skeletal talons."
-
-msgid "unnatural/doodads/vegetation/claws_stump.proto/title"
-msgstr "Claws stump"
-
 msgid "unnatural/doodads/vegetation/cup_fruit_tree.proto/description"
 msgstr "Produces open cup-shaped fruit that collects rainwater."
 
 msgid "unnatural/doodads/vegetation/cup_fruit_tree.proto/title"
 msgstr "Cup fruit tree"
+
+msgid "unnatural/doodads/vegetation/dark_bulb.proto/description"
+msgstr "Dark bulb"
+
+msgid "unnatural/doodads/vegetation/dark_bulb.proto/title"
+msgstr "Dark bulb"
 
 msgid "unnatural/doodads/vegetation/dart_bush.proto/description"
 msgstr "Fires needle-like seeds when disturbed."

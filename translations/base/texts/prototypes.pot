@@ -336,6 +336,12 @@ msgstr "Obtained from own units dying in a heroic assaults."
 msgid "unnatural/base/resources/experience.proto/title"
 msgstr "Experience"
 
+msgid "unnatural/base/scavengers/buildings/turret.proto/description"
+msgstr "Turret"
+
+msgid "unnatural/base/scavengers/buildings/turret.proto/title"
+msgstr "Turret"
+
 msgid "unnatural/base/technocracy/buildings/air_factory.proto/description"
 msgstr "Produces F/F (flying or floating) machines."
 
