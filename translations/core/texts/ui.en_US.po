@@ -324,6 +324,9 @@ msgstr "Paused"
 msgid "unnatural/commonGame/resourcesOverview"
 msgstr "Resources overview {0}"
 
+msgid "unnatural/commonGame/unitsCapacityLimit"
+msgstr "Units capacity limit"
+
 msgid "unnatural/commonGame/unitsOverview"
 msgstr "Units overview {0}"
 
@@ -486,6 +489,9 @@ msgstr "Converting map"
 msgid "unnatural/editor/decorations"
 msgstr "Decorations"
 
+msgid "unnatural/editor/decorationsProperties"
+msgstr "Decorations properties"
+
 msgid "unnatural/editor/decorationsWithKeybind"
 msgstr "Decorations {0}"
 
@@ -575,6 +581,36 @@ msgstr "Map sucessfully saved."
 
 msgid "unnatural/editor/markers"
 msgstr "Markers"
+
+msgid "unnatural/editor/markers/addBase"
+msgstr "Add base"
+
+msgid "unnatural/editor/markers/addCameraPosition"
+msgstr "Add camera focusing on ground point"
+
+msgid "unnatural/editor/markers/addCameraTransform"
+msgstr "Add camera with exact view"
+
+msgid "unnatural/editor/markers/addMapPosition"
+msgstr "Add map position (point of interest)"
+
+msgid "unnatural/editor/markers/duration"
+msgstr "Duration"
+
+msgid "unnatural/editor/markers/name"
+msgstr "Name"
+
+msgid "unnatural/editor/markers/preview"
+msgstr "Preview"
+
+msgid "unnatural/editor/markers/reset"
+msgstr "Reset"
+
+msgid "unnatural/editor/markers/smooth"
+msgstr "Smooth"
+
+msgid "unnatural/editor/markersProperties"
+msgstr "Markers properties"
 
 msgid "unnatural/editor/markersWithKeybind"
 msgstr "Markers {0}"
@@ -735,6 +771,9 @@ msgstr "Load"
 msgid "unnatural/gameMenu/pause"
 msgstr "Pause"
 
+msgid "unnatural/gameMenu/resume"
+msgstr "Resume"
+
 msgid "unnatural/gameMenu/save"
 msgstr "Save"
 
@@ -810,12 +849,6 @@ msgstr "Save camera {0}"
 msgid "unnatural/key/cameraStore/useCamera"
 msgstr "Use camera {0}"
 
-msgid "unnatural/key/cinematic/cameraControls"
-msgstr "Camera controls"
-
-msgid "unnatural/key/cinematic/cameraControlsKeys"
-msgstr "WSADEQ, Mmb"
-
 msgid "unnatural/key/cinematic/deleteWaypoint"
 msgstr "Delete waypoint"
 
@@ -828,8 +861,32 @@ msgstr "Insert waypoint before"
 msgid "unnatural/key/cinematic/jumpTimestamp"
 msgstr "Jump to timestamp"
 
+msgid "unnatural/key/cinematic/moveBackwards"
+msgstr "Move backwards"
+
+msgid "unnatural/key/cinematic/moveDown"
+msgstr "Move down"
+
+msgid "unnatural/key/cinematic/moveForward"
+msgstr "Move forward"
+
+msgid "unnatural/key/cinematic/moveLeft"
+msgstr "Move left"
+
+msgid "unnatural/key/cinematic/moveRight"
+msgstr "Move right"
+
+msgid "unnatural/key/cinematic/moveUp"
+msgstr "Move up"
+
 msgid "unnatural/key/cinematic/overwriteWaypoint"
 msgstr "Overwrite waypoint"
+
+msgid "unnatural/key/cinematic/rollLeft"
+msgstr "Roll left"
+
+msgid "unnatural/key/cinematic/rollRight"
+msgstr "Roll right"
 
 msgid "unnatural/key/cinematic/saveTimestamp"
 msgstr "Save timestamp"
@@ -857,6 +914,9 @@ msgstr "Start fly-through"
 
 msgid "unnatural/key/cinematic/toggleCinematicMode"
 msgstr "Toggle cinematic mode"
+
+msgid "unnatural/key/cinematic/turning"
+msgstr "Turning"
 
 msgid "unnatural/key/constructions/cancelMenu"
 msgstr "Cancel menu"
@@ -888,14 +948,23 @@ msgstr "Show tile neighbors"
 msgid "unnatural/key/debug/showUnitsPaths"
 msgstr "Show units paths"
 
+msgid "unnatural/key/editorMarkers/destroy"
+msgstr "Destroy"
+
+msgid "unnatural/key/editorMarkers/move"
+msgstr "Move"
+
+msgid "unnatural/key/editorMarkers/selection"
+msgstr "Selection"
+
 msgid "unnatural/key/editorScreen/decorations"
 msgstr "Decorations"
 
 msgid "unnatural/key/editorScreen/doodads"
 msgstr "Doodads"
 
-msgid "unnatural/key/editorScreen/doodadsProperties"
-msgstr "Doodads properties"
+msgid "unnatural/key/editorScreen/editProperties"
+msgstr "Edit properties"
 
 msgid "unnatural/key/editorScreen/markers"
 msgstr "Markers"
@@ -2097,6 +2166,9 @@ msgstr "Rank"
 msgid "unnatural/ranked/ranked"
 msgstr "Ranked"
 
+msgid "unnatural/ranked/requiresLevel5"
+msgstr "Requires level 5."
+
 msgid "unnatural/ranked/results/date"
 msgstr "Date"
 
@@ -2405,6 +2477,12 @@ msgstr "Secrets"
 
 msgid "unnatural/sessionConfig/secrets/tooltip"
 msgstr "Hides enemy healthbars and recipes."
+
+msgid "unnatural/sessionConfig/unitsCapacity"
+msgstr "Units capacity"
+
+msgid "unnatural/sessionConfig/unitsCapacity/tooltip"
+msgstr "Limits total number of all units by all players together.\nAll production and recipes are paused when the limit is reached."
 
 msgid "unnatural/sessionMap/noMap"
 msgstr "No map"

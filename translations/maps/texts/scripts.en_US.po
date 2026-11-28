@@ -15,17 +15,17 @@ msgstr ""
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
 
+msgid "unnatural/campaigns/proving_grounds/bio_name"
+msgstr "Brenda"
+
+msgid "unnatural/campaigns/proving_grounds/tech_name"
+msgstr "Marvin"
+
 msgid "unnatural/maps/proving_grounds/aether_must_flow/advancedResearchHasCompleted"
 msgstr "Advanced research has concluded too.\nWe implanted microchips in their brains."
 
-msgid "unnatural/maps/proving_grounds/aether_must_flow/aetherSuppliesMustNotInterrupt"
-msgstr "Aether supplies must not be interuppted.\nDefend the trucks."
-
 msgid "unnatural/maps/proving_grounds/aether_must_flow/basicResearchHasCompleted"
 msgstr "Basic research has succeeded. We have cracked their stealth.\nUse these scouts and siege units and carefully destroy the biomass base."
-
-msgid "unnatural/maps/proving_grounds/aether_must_flow/biomassInfectionBrokeOut"
-msgstr "Biomass infection broke out nearby,\nand is threteaning our research."
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/bonusContinueProtectingTrucks"
 msgstr "Bonus: continue protecting the trucks."
@@ -36,6 +36,9 @@ msgstr "Destroy biomass hatcheries."
 msgid "unnatural/maps/proving_grounds/aether_must_flow/ensureAetherIsDeliveredProtectTrucks"
 msgstr "Ensure aether is delivered: protect the trucks."
 
+msgid "unnatural/maps/proving_grounds/aether_must_flow/focusOnProtectingOurTrucks"
+msgstr "Focus on protecting our trucks, so that we can finish our research."
+
 msgid "unnatural/maps/proving_grounds/aether_must_flow/hereAreSomeReinforcements"
 msgstr "Here are some reinforcements for you."
 
@@ -44,6 +47,15 @@ msgstr "Research: {0} %"
 
 msgid "unnatural/maps/proving_grounds/aether_must_flow/researchIsHalfwayDone"
 msgstr "Research is halfway done. Keep up the good work."
+
+msgid "unnatural/maps/proving_grounds/aether_must_flow/theirBaseIsProtectedWithInvisibleTraps"
+msgstr "Their base is protected with invisible traps. Do not engage it, yet."
+
+msgid "unnatural/maps/proving_grounds/aether_must_flow/unfortunatelyBiomassInfectionBrokeOutNearby"
+msgstr "Unfortunately, a Biomass infection broke out nearby."
+
+msgid "unnatural/maps/proving_grounds/aether_must_flow/weCapturedBeastsAndBeginResearch"
+msgstr "We have captured some native beasts, and begin our research."
 
 msgid "unnatural/maps/proving_grounds/brainfryer/brainfryerConstruction"
 msgstr "Brainfryer construction: {0} %"
