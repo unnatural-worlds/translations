@@ -126,17 +126,17 @@ msgstr "Unfortunately, the soil is stretched so thin, that more buildings would 
 msgid "unnatural/maps/proving_grounds/fertile_grounds/weCannotBuild"
 msgstr "We cannot build, but we can capture them instead."
 
-msgid "unnatural/maps/proving_grounds/surrounded/biomassLaunchedOffensive"
-msgstr "Biomass has launched a quick offensive on our mining colony."
+msgid "unnatural/maps/proving_grounds/surrounded/chooseFocusForResearchAndKeepSwitchingItUp"
+msgstr "Choose focus for our research, and keep switching it up when opportune."
 
 msgid "unnatural/maps/proving_grounds/surrounded/destroyAllEnemyOverlords"
 msgstr "Destroy all enemy Overlords."
 
-msgid "unnatural/maps/proving_grounds/surrounded/weHaveSomeDefenses"
-msgstr "We have managed to build some defenses. It will hold them for a time."
+msgid "unnatural/maps/proving_grounds/surrounded/multipleBiomassForcesFoundUsWeMustBuildUpOurDefenses"
+msgstr "Multiple biomass forces already found us. We must build up our defenses."
 
-msgid "unnatural/maps/proving_grounds/surrounded/weMustStrikeBack"
-msgstr "But we must strike back, or they will overrun us eventually."
+msgid "unnatural/maps/proving_grounds/surrounded/waitForOurArmyToGrowAndCrushTheEnemy"
+msgstr "Wait for our army to grow, and decisively crush the enemy in the end."
 
 msgid "unnatural/maps/proving_grounds/tea_brewing/brewedTea"
 msgstr "Brewed tea: {0} / 1000"
