@@ -1011,6 +1011,9 @@ msgstr "High priority"
 msgid "unnatural/key/orders/loadResource"
 msgstr "Load resource"
 
+msgid "unnatural/key/orders/move"
+msgstr "Move"
+
 msgid "unnatural/key/orders/normalPriority"
 msgstr "Normal priority"
 
