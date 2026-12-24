@@ -31,7 +31,7 @@ msgid "unnatural/base/biomass/buildings/anchor_bulb.proto/title"
 msgstr "Anchor bulb"
 
 msgid "unnatural/base/biomass/buildings/anchor_spikes.proto/description"
-msgstr "Spikes anchored in a place. A floating wall."
+msgstr "Spikes anchored in place. A floating wall."
 
 msgid "unnatural/base/biomass/buildings/anchor_spikes.proto/title"
 msgstr "Anchor spikes"
@@ -173,20 +173,21 @@ msgid "unnatural/base/biomass/units/jumpscare.proto/title"
 msgstr "Jumpscare"
 
 msgid "unnatural/base/biomass/units/lasher.proto/description"
-msgstr "Amphibious fire support unit."
+msgstr "Amphibious fire-support unit."
 
 msgid "unnatural/base/biomass/units/lasher.proto/title"
 msgstr "Lasher"
 
 msgid "unnatural/base/biomass/units/maggot.proto/description"
-msgstr "Servant. Carries nutrients from roots to fruition. Incapable of attacks."
+msgstr "Servant. Carries nutrients from roots to fruition.\n"
+"Incapable of attacks."
 
 msgid "unnatural/base/biomass/units/maggot.proto/title"
 msgstr "Maggot"
 
 msgid "unnatural/base/biomass/units/mechlas.proto/description"
 msgstr "Absorbed piece of technical machinery, and evolved.\n"
-"Flying fire support unit."
+"Flying fire-support unit."
 
 msgid "unnatural/base/biomass/units/mechlas.proto/title"
 msgstr "Mechlas"
@@ -219,14 +220,14 @@ msgid "unnatural/base/biomass/units/slug.proto/title"
 msgstr "Slug"
 
 msgid "unnatural/base/biomass/units/stingray.proto/description"
-msgstr "Stealthy nave flanking unit."
+msgstr "Stealthy navy flanking unit."
 
 msgid "unnatural/base/biomass/units/stingray.proto/title"
 msgstr "Stingray"
 
 msgid "unnatural/base/biomass/units/sunbeam.proto/description"
 msgstr "Channels thick beam of energy.\n"
-"Fire support unit."
+"Fire-support unit."
 
 msgid "unnatural/base/biomass/units/sunbeam.proto/title"
 msgstr "Sunbeam"
@@ -239,7 +240,7 @@ msgid "unnatural/base/biomass/units/toxiloon.proto/title"
 msgstr "Toxiloon"
 
 msgid "unnatural/base/biomass/units/venomite.proto/description"
-msgstr "Stealthy fire support unit."
+msgstr "Stealthy fire-support unit."
 
 msgid "unnatural/base/biomass/units/venomite.proto/title"
 msgstr "Venomite"
@@ -307,19 +308,19 @@ msgid "unnatural/base/biomass/upgrades/venom.proto/title"
 msgstr "Venom"
 
 msgid "unnatural/base/ores/aether_deposit.proto/description"
-msgstr "Aether deposit"
+msgstr "Aether gas seeping up from the ground."
 
 msgid "unnatural/base/ores/aether_deposit.proto/title"
 msgstr "Aether deposit"
 
 msgid "unnatural/base/ores/metal_deposit.proto/description"
-msgstr "Metal deposit"
+msgstr "Site rich with metallic ore."
 
 msgid "unnatural/base/ores/metal_deposit.proto/title"
 msgstr "Metal deposit"
 
 msgid "unnatural/base/ores/oil_deposit.proto/description"
-msgstr "Oil deposit"
+msgstr "Puddle of crude oil."
 
 msgid "unnatural/base/ores/oil_deposit.proto/title"
 msgstr "Oil deposit"
@@ -331,13 +332,13 @@ msgid "unnatural/base/resources/credits.proto/title"
 msgstr "Credits"
 
 msgid "unnatural/base/resources/experience.proto/description"
-msgstr "Obtained from own units dying in a heroic assaults."
+msgstr "Obtained from own units sacrificed in heroic assaults."
 
 msgid "unnatural/base/resources/experience.proto/title"
 msgstr "Experience"
 
 msgid "unnatural/base/scavengers/buildings/turret.proto/description"
-msgstr "Turret"
+msgstr "Basic scavengers turret."
 
 msgid "unnatural/base/scavengers/buildings/turret.proto/title"
 msgstr "Turret"
@@ -349,13 +350,13 @@ msgid "unnatural/base/technocracy/buildings/air_factory.proto/title"
 msgstr "Air factory"
 
 msgid "unnatural/base/technocracy/buildings/armory.proto/description"
-msgstr "Provides reinforced armor to all units and buildings."
+msgstr "Provides additional improvements to all units."
 
 msgid "unnatural/base/technocracy/buildings/armory.proto/title"
 msgstr "Armory"
 
 msgid "unnatural/base/technocracy/buildings/arsenal.proto/description"
-msgstr "Provides additional firepower to all units and buildings."
+msgstr "Arsenal"
 
 msgid "unnatural/base/technocracy/buildings/arsenal.proto/title"
 msgstr "Arsenal"
@@ -404,7 +405,7 @@ msgid "unnatural/base/technocracy/buildings/guardian.proto/title"
 msgstr "Guardian"
 
 msgid "unnatural/base/technocracy/buildings/laboratory.proto/description"
-msgstr "Mad scientist, surfing on the waves of Aether, with a microscope and large antenna, broadcasting tweaks and tunes to empower everyone."
+msgstr "Mad scientist, surfing on the waves of aether, with a microscope and large antenna, broadcasting tweaks and tunes to empower everyone."
 
 msgid "unnatural/base/technocracy/buildings/laboratory.proto/title"
 msgstr "Laboratory"
@@ -428,7 +429,7 @@ msgid "unnatural/base/technocracy/buildings/radar.proto/title"
 msgstr "Radar"
 
 msgid "unnatural/base/technocracy/buildings/refinery.proto/description"
-msgstr "Compacts raw oil into usable derivatives."
+msgstr "Compacts crude oil into usable derivatives."
 
 msgid "unnatural/base/technocracy/buildings/refinery.proto/title"
 msgstr "Refinery"
@@ -446,7 +447,8 @@ msgid "unnatural/base/technocracy/buildings/talos.proto/title"
 msgstr "Talos"
 
 msgid "unnatural/base/technocracy/buildings/thor.proto/description"
-msgstr "Giant offensive long-range tower."
+msgstr "Giant offensive long-range tower.\n"
+"Requires clear line of sight, and vision clear of fog, to the target."
 
 msgid "unnatural/base/technocracy/buildings/thor.proto/title"
 msgstr "Thor"
@@ -555,16 +557,16 @@ msgid "unnatural/base/technocracy/resources/quark_foam.proto/title"
 msgstr "Quark foam"
 
 msgid "unnatural/base/technocracy/resources/voidspace_block.proto/description"
-msgstr "The vast and empty space inside molecules, after the atoms were removed, encased in a box.\n"
+msgstr "The vast and empty space inside molecules, encased in a box, after the atoms were removed.\n"
 "Much technical. Much advanced. No idea."
 
 msgid "unnatural/base/technocracy/resources/voidspace_block.proto/title"
 msgstr "Voidspace block"
 
 msgid "unnatural/base/technocracy/technocracy.proto/description"
-msgstr "The key is to automate the automation itself.\n"
-"Use of AI technologies has replaced most of humans, almost to the point of extinction.\n"
-"The machine itself is now alive, and evolves rapidly.\n\n"
+msgstr "The key was to automate the automation itself.\n"
+"The machine is now alive, and evolves rapidly.\n"
+"Uses strong goal-focused units with emphasis on technological progression and upgrades.\n\n"
 "Recommended for beginners."
 
 msgid "unnatural/base/technocracy/technocracy.proto/title"
@@ -597,7 +599,7 @@ msgstr "Drone"
 
 msgid "unnatural/base/technocracy/units/golem.proto/description"
 msgstr "Slightly derailed robot.\n"
-"Fire support cliff-walking robot with ballistic gun."
+"Fire-support cliff-walking robot with ballistic gun."
 
 msgid "unnatural/base/technocracy/units/golem.proto/title"
 msgstr "Golem"
@@ -616,13 +618,13 @@ msgid "unnatural/base/technocracy/units/kitsune.proto/title"
 msgstr "Kitsune"
 
 msgid "unnatural/base/technocracy/units/lurker.proto/description"
-msgstr "Stealthy cliff-walking fire support unit."
+msgstr "Stealthy cliff-walking fire-support unit."
 
 msgid "unnatural/base/technocracy/units/lurker.proto/title"
 msgstr "Lurker"
 
 msgid "unnatural/base/technocracy/units/mermaid.proto/description"
-msgstr "Amphibious fire support unit with splash damage."
+msgstr "Amphibious fire-support unit with splash damage."
 
 msgid "unnatural/base/technocracy/units/mermaid.proto/title"
 msgstr "Mermaid"
@@ -635,7 +637,7 @@ msgstr "Paladin"
 
 msgid "unnatural/base/technocracy/units/tripod.proto/description"
 msgstr "Accurate laser pointer.\n"
-"Fire support unit."
+"Fire-support unit."
 
 msgid "unnatural/base/technocracy/units/tripod.proto/title"
 msgstr "Tripod"

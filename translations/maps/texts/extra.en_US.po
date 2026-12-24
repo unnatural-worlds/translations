@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: unnatural-worlds\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI\n"
+"Last-Translator: translations <translations@unnatural-worlds.com>\n"
+"Language-Team: English\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+"X-Crowdin-SourceKey: msgstr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: unnatural-worlds\n"
+"X-Crowdin-Project-ID: 677934\n"
+"X-Crowdin-Language: en\n"
+
+msgid "mission/supply_consumption.proto/description"
+msgstr "Consumes refined aether to maintain the creature in the tank."
+
+msgid "mission/supply_consumption.proto/title"
+msgstr "Researching"
+
+msgid "mission/supply_crate.proto/description"
+msgstr "Aether prepared for simpler transportation."
+
+msgid "mission/supply_crate.proto/title"
+msgstr "Refined aether"
+
+msgid "mission/supply_delivered.proto/description"
+msgstr "Completed research from the captured creature."
+
+msgid "mission/supply_delivered.proto/title"
+msgstr "Research token"
+
+msgid "mission/supply_production.proto/description"
+msgstr "Prepares aether for simpler transportation."
+
+msgid "mission/supply_production.proto/title"
+msgstr "Refine aether"
+
+msgid "mission/brewing.proto/description"
+msgstr "Preserves leaves for making delicious tea."
+
+msgid "mission/brewing.proto/title"
+msgstr "Tea leaves"
+
+msgid "mission/tea.proto/description"
+msgstr "Leaves of delicious tea."
+
+msgid "mission/tea.proto/title"
+msgstr "Tea"

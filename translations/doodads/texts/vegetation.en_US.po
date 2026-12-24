@@ -58,7 +58,7 @@ msgid "unnatural/doodads/vegetation/cup_fruit_tree.proto/title"
 msgstr "Cup fruit tree"
 
 msgid "unnatural/doodads/vegetation/dark_bulb.proto/description"
-msgstr "Dark bulb"
+msgstr "Glowbulb that was injected with a corrupted dose of DNA."
 
 msgid "unnatural/doodads/vegetation/dark_bulb.proto/title"
 msgstr "Dark bulb"

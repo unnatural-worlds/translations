@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unnatural-worlds\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI\n"
-"PO-Revision-Date: 2026-10-18 01:26\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI\n"
 "Last-Translator: translations <translations@unnatural-worlds.com>\n"
 "Language-Team: English\n"
 "MIME-Version: 1.0\n"
@@ -14,9 +14,28 @@ msgstr ""
 "X-Crowdin-Project: unnatural-worlds\n"
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
-"X-Crowdin-File: /maps/texts/translations.pot\n"
-"X-Crowdin-File-ID: 141\n"
 
-msgid "unnatural/maps/proving_grounds/dummy/dummy"
-msgstr "dummy"
+msgid "unnatural/campaigns/proving_grounds/aether_must_flow/axolotl_tank.proto/description"
+msgstr "Axolotl tank"
+
+msgid "unnatural/campaigns/proving_grounds/aether_must_flow/axolotl_tank.proto/title"
+msgstr "Axolotl tank"
+
+msgid "unnatural/campaigns/proving_grounds/brainfryer/brainfryer.proto/description"
+msgstr "Brainfryer"
+
+msgid "unnatural/campaigns/proving_grounds/brainfryer/brainfryer.proto/title"
+msgstr "Brainfryer"
+
+msgid "unnatural/campaigns/proving_grounds/disturbed_core/inhibitor.proto/description"
+msgstr "Inhibitor"
+
+msgid "unnatural/campaigns/proving_grounds/disturbed_core/inhibitor.proto/title"
+msgstr "Inhibitor"
+
+msgid "unnatural/campaigns/proving_grounds/tea_brewing/granary.proto/description"
+msgstr "Granary"
+
+msgid "unnatural/campaigns/proving_grounds/tea_brewing/granary.proto/title"
+msgstr "Granary"
 

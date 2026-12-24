@@ -303,6 +303,9 @@ msgstr "Defeated"
 msgid "unnatural/commonGame/diplomacy"
 msgstr "Diplomacy {0}"
 
+msgid "unnatural/commonGame/earlyAccessVersion"
+msgstr "Early access version "
+
 msgid "unnatural/commonGame/freeDevelopmentPreview"
 msgstr "Free development preview "
 
@@ -1259,6 +1262,15 @@ msgstr "It may not be representative of the final product."
 
 msgid "unnatural/mainMenu/developmentPreview/thisFreeVersionWasMadeAvailable"
 msgstr "This free version was made available to check for technical issues, and to collect feedback."
+
+msgid "unnatural/mainMenu/earlyAccess/earlyAccess"
+msgstr "Early access"
+
+msgid "unnatural/mainMenu/earlyAccess/theGameIsInActiveDevelopment"
+msgstr "This game is in active development.\nAdditional features and content are planned for future updates."
+
+msgid "unnatural/mainMenu/earlyAccess/yourFeedbackIsAppreciated"
+msgstr "Your feedback is appreciated."
 
 msgid "unnatural/mainMenu/linux/linuxVersion"
 msgstr "Linux version"

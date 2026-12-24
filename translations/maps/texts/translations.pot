@@ -15,5 +15,27 @@ msgstr ""
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
 
-msgid "unnatural/maps/proving_grounds/dummy/dummy"
-msgstr "dummy"
+msgid "unnatural/campaigns/proving_grounds/aether_must_flow/axolotl_tank.proto/description"
+msgstr "Axolotl tank"
+
+msgid "unnatural/campaigns/proving_grounds/aether_must_flow/axolotl_tank.proto/title"
+msgstr "Axolotl tank"
+
+msgid "unnatural/campaigns/proving_grounds/brainfryer/brainfryer.proto/description"
+msgstr "Brainfryer"
+
+msgid "unnatural/campaigns/proving_grounds/brainfryer/brainfryer.proto/title"
+msgstr "Brainfryer"
+
+msgid "unnatural/campaigns/proving_grounds/disturbed_core/inhibitor.proto/description"
+msgstr "Inhibitor"
+
+msgid "unnatural/campaigns/proving_grounds/disturbed_core/inhibitor.proto/title"
+msgstr "Inhibitor"
+
+msgid "unnatural/campaigns/proving_grounds/tea_brewing/granary.proto/description"
+msgstr "Granary"
+
+msgid "unnatural/campaigns/proving_grounds/tea_brewing/granary.proto/title"
+msgstr "Granary"
+

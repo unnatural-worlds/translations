@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unnatural-worlds\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI\n"
-"PO-Revision-Date: 2026-10-18 01:26\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI\n"
 "Last-Translator: translations <translations@unnatural-worlds.com>\n"
 "Language-Team: English\n"
 "MIME-Version: 1.0\n"
@@ -14,62 +14,6 @@ msgstr ""
 "X-Crowdin-Project: unnatural-worlds\n"
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
-"X-Crowdin-File: /base/texts/miscellaneous.pot\n"
-"X-Crowdin-File-ID: 58\n"
-
-msgid "unnatural/base/themes/antimatter"
-msgstr "Antimatter"
-
-msgid "unnatural/base/themes/corrosive"
-msgstr "Corrosive"
-
-msgid "unnatural/base/themes/fire"
-msgstr "Fire"
-
-msgid "unnatural/base/themes/kinetic"
-msgstr "Kinetic"
-
-msgid "unnatural/base/themes/laser"
-msgstr "Laser"
-
-msgid "unnatural/base/themes/plasma"
-msgstr "Plasma"
-
-msgid "unnatural/base/themes/armor_plates"
-msgstr "Armor plates"
-
-msgid "unnatural/base/themes/biological"
-msgstr "Biological"
-
-msgid "unnatural/base/themes/building"
-msgstr "Building"
-
-msgid "unnatural/base/themes/energy_shield"
-msgstr "Energy shield"
-
-msgid "unnatural/base/themes/invulnerable"
-msgstr "Invulnerable"
-
-msgid "unnatural/base/themes/mechanical"
-msgstr "Mechanical"
-
-msgid "unnatural/base/terrainTypes/road"
-msgstr "Road"
-
-msgid "unnatural/base/terrainTypes/flat"
-msgstr "Flat"
-
-msgid "unnatural/base/terrainTypes/rough"
-msgstr "Rough"
-
-msgid "unnatural/base/terrainTypes/cliffs"
-msgstr "Cliffs"
-
-msgid "unnatural/base/terrainTypes/water"
-msgstr "Water"
-
-msgid "unnatural/base/category/civilian"
-msgstr "Civilian"
 
 msgid "unnatural/base/category/economy"
 msgstr "Economy"
@@ -79,4 +23,76 @@ msgstr "Military"
 
 msgid "unnatural/base/category/production"
 msgstr "Production"
+
+msgid "unnatural/base/terrainTypes/cliffs"
+msgstr "Cliffs"
+
+msgid "unnatural/base/terrainTypes/flat"
+msgstr "Flat"
+
+msgid "unnatural/base/terrainTypes/road"
+msgstr "Road"
+
+msgid "unnatural/base/terrainTypes/rough"
+msgstr "Rough"
+
+msgid "unnatural/base/terrainTypes/water"
+msgstr "Water"
+
+msgid "unnatural/base/traits/acid"
+msgstr "Acid"
+
+msgid "unnatural/base/traits/army"
+msgstr "Army"
+
+msgid "unnatural/base/traits/biological"
+msgstr "Biological"
+
+msgid "unnatural/base/traits/building"
+msgstr "Building"
+
+msgid "unnatural/base/traits/fire"
+msgstr "Fire"
+
+msgid "unnatural/base/traits/fire_support"
+msgstr "Fire-support"
+
+msgid "unnatural/base/traits/flanking"
+msgstr "Flanking"
+
+msgid "unnatural/base/traits/front_line"
+msgstr "Front-line"
+
+msgid "unnatural/base/traits/hero"
+msgstr "Hero"
+
+msgid "unnatural/base/traits/invulnerable"
+msgstr "Invulnerable"
+
+msgid "unnatural/base/traits/laser"
+msgstr "Laser"
+
+msgid "unnatural/base/traits/mechanical"
+msgstr "Mechanical"
+
+msgid "unnatural/base/traits/physical"
+msgstr "Physical"
+
+msgid "unnatural/base/traits/plasma"
+msgstr "Plasma"
+
+msgid "unnatural/base/traits/scavenger"
+msgstr "Scavenger"
+
+msgid "unnatural/base/traits/scout"
+msgstr "Scout"
+
+msgid "unnatural/base/traits/shield"
+msgstr "Shield"
+
+msgid "unnatural/base/traits/siege"
+msgstr "Siege"
+
+msgid "unnatural/base/traits/unarmed"
+msgstr "Unarmed"
 

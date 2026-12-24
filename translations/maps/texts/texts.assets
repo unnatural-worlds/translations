@@ -4,5 +4,6 @@ texts.pack
 
 []
 scheme = texts
+extra.pot
 scripts.pot
 translations.pot
