@@ -16,25 +16,25 @@ msgstr ""
 "X-Crowdin-Language: en\n"
 
 msgid "unnatural/campaigns/proving_grounds/aether_must_flow/axolotl_tank.proto/description"
-msgstr "Axolotl tank"
+msgstr "Contains a captured beast for research purposes."
 
 msgid "unnatural/campaigns/proving_grounds/aether_must_flow/axolotl_tank.proto/title"
 msgstr "Axolotl tank"
 
 msgid "unnatural/campaigns/proving_grounds/brainfryer/brainfryer.proto/description"
-msgstr "Brainfryer"
+msgstr "When fully charged, emits a signal that melts neural connections."
 
 msgid "unnatural/campaigns/proving_grounds/brainfryer/brainfryer.proto/title"
 msgstr "Brainfryer"
 
 msgid "unnatural/campaigns/proving_grounds/disturbed_core/inhibitor.proto/description"
-msgstr "Inhibitor"
+msgstr "Sends EM charge when charged, which inhibits mechanical units."
 
 msgid "unnatural/campaigns/proving_grounds/disturbed_core/inhibitor.proto/title"
 msgstr "Inhibitor"
 
 msgid "unnatural/campaigns/proving_grounds/tea_brewing/granary.proto/description"
-msgstr "Granary"
+msgstr "Stores tea leaves."
 
 msgid "unnatural/campaigns/proving_grounds/tea_brewing/granary.proto/title"
 msgstr "Granary"

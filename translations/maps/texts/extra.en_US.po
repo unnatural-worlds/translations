@@ -15,29 +15,31 @@ msgstr ""
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
 
-msgid "mission/supply_consumption.proto/description"
+
+msgid "mission/researching.proto/description"
 msgstr "Consumes refined aether to maintain the creature in the tank."
 
-msgid "mission/supply_consumption.proto/title"
+msgid "mission/researching.proto/title"
 msgstr "Researching"
 
-msgid "mission/supply_crate.proto/description"
+msgid "mission/refined_aether.proto/description"
 msgstr "Aether prepared for simpler transportation."
 
-msgid "mission/supply_crate.proto/title"
+msgid "mission/refined_aether.proto/title"
 msgstr "Refined aether"
 
-msgid "mission/supply_delivered.proto/description"
+msgid "mission/research_token.proto/description"
 msgstr "Completed research from the captured creature."
 
-msgid "mission/supply_delivered.proto/title"
+msgid "mission/research_token.proto/title"
 msgstr "Research token"
 
-msgid "mission/supply_production.proto/description"
+msgid "mission/refining.proto/description"
 msgstr "Prepares aether for simpler transportation."
 
-msgid "mission/supply_production.proto/title"
+msgid "mission/refining.proto/title"
 msgstr "Refine aether"
+
 
 msgid "mission/brewing.proto/description"
 msgstr "Preserves leaves for making delicious tea."
@@ -50,3 +52,36 @@ msgstr "Leaves of delicious tea."
 
 msgid "mission/tea.proto/title"
 msgstr "Tea"
+
+
+msgid "mission/charging.proto/description"
+msgstr "Prepares a charge for the brainfryer."
+
+msgid "mission/charging.proto/title"
+msgstr "Charging"
+
+msgid "mission/frying_charge.proto/description"
+msgstr "Charge for the brainfryer."
+
+msgid "mission/frying_charge.proto/title"
+msgstr "Frying charge"
+
+msgid "mission/frying_token.proto/description"
+msgstr "Finished brainfrying token."
+
+msgid "mission/frying_token.proto/title"
+msgstr "Frying token"
+
+msgid "mission/frying.proto/description"
+msgstr "Use a charge to activate the brainfryer."
+
+msgid "mission/frying.proto/title"
+msgstr "Frying"
+
+msgid "mission/charger.proto/description"
+msgstr "Prepares charges for the brainfryer."
+
+msgid "mission/charger.proto/title"
+msgstr "Charger"
+
+

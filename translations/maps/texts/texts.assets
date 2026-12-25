@@ -5,5 +5,5 @@ texts.pack
 []
 scheme = texts
 extra.pot
+prototypes.pot
 scripts.pot
-translations.pot

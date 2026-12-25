@@ -15,6 +15,12 @@ msgstr ""
 "X-Crowdin-Project-ID: 677934\n"
 "X-Crowdin-Language: en\n"
 
+msgid "unnatural/doodads/decorations/arsenal.proto/description"
+msgstr "Abandoned stash of guns."
+
+msgid "unnatural/doodads/decorations/arsenal.proto/title"
+msgstr "Arsenal"
+
 msgid "unnatural/doodads/decorations/axolotl_tank.proto/description"
 msgstr "A reinforced aqua-vault housing bioengineered axolotls, prized for their regenerative enzymes used in field medkits."
 

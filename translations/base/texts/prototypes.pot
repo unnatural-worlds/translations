@@ -355,12 +355,6 @@ msgstr "Provides additional improvements to all units."
 msgid "unnatural/base/technocracy/buildings/armory.proto/title"
 msgstr "Armory"
 
-msgid "unnatural/base/technocracy/buildings/arsenal.proto/description"
-msgstr "Arsenal"
-
-msgid "unnatural/base/technocracy/buildings/arsenal.proto/title"
-msgstr "Arsenal"
-
 msgid "unnatural/base/technocracy/buildings/bots_factory.proto/description"
 msgstr "Produces bipedal and multipedal robots."
 
