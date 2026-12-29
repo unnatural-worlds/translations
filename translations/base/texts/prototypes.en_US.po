@@ -483,6 +483,12 @@ msgstr "Sell aether"
 msgid "unnatural/base/technocracy/recipes/sell_aether.proto/title"
 msgstr "Sell aether"
 
+msgid "unnatural/base/technocracy/recipes/sell_experience.proto/description"
+msgstr "Sell experience"
+
+msgid "unnatural/base/technocracy/recipes/sell_experience.proto/title"
+msgstr "Sell experience"
+
 msgid "unnatural/base/technocracy/recipes/sell_metal.proto/description"
 msgstr "Sell metal"
 
@@ -573,7 +579,7 @@ msgid "unnatural/base/technocracy/units/atv.proto/title"
 msgstr "A.T.V."
 
 msgid "unnatural/base/technocracy/units/big_boom_boy.proto/description"
-msgstr "Carries a nuclear bomb in its chest. It will detonate at an opportune moment."
+msgstr "Carries a nuclear bomb in its chest. It will detonate at an opportune moment. 'Big bada boom.'"
 
 msgid "unnatural/base/technocracy/units/big_boom_boy.proto/title"
 msgstr "Big boom boy"

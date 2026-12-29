@@ -483,6 +483,12 @@ msgstr "Sell aether"
 msgid "unnatural/base/technocracy/recipes/sell_aether.proto/title"
 msgstr "Sell aether"
 
+msgid "unnatural/base/technocracy/recipes/sell_experience.proto/description"
+msgstr "Sell experience"
+
+msgid "unnatural/base/technocracy/recipes/sell_experience.proto/title"
+msgstr "Sell experience"
+
 msgid "unnatural/base/technocracy/recipes/sell_metal.proto/description"
 msgstr "Sell metal"
 

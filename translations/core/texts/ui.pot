@@ -232,7 +232,7 @@ msgid "unnatural/campaigns/demo"
 msgstr "Demo"
 
 msgid "unnatural/campaigns/madProtocol"
-msgstr "M.A.D. Protocol"
+msgstr "M.A.D. protocol"
 
 msgid "unnatural/campaigns/missions/complete"
 msgstr "Complete"
@@ -262,10 +262,37 @@ msgid "unnatural/campaigns/play"
 msgstr "Play"
 
 msgid "unnatural/campaigns/provingGrounds"
-msgstr "Proving Grounds"
+msgstr "Proving grounds"
+
+msgid "unnatural/campaigns/provingGrounds/aether_must_flow"
+msgstr "Aether must flow"
+
+msgid "unnatural/campaigns/provingGrounds/brainfryer"
+msgstr "Brainfryer"
+
+msgid "unnatural/campaigns/provingGrounds/disturbed_core"
+msgstr "Disturbed core"
+
+msgid "unnatural/campaigns/provingGrounds/em_field"
+msgstr "EM field"
+
+msgid "unnatural/campaigns/provingGrounds/fertile_grounds"
+msgstr "Fertile grounds"
+
+msgid "unnatural/campaigns/provingGrounds/gladiator_games"
+msgstr "Gladiator games"
+
+msgid "unnatural/campaigns/provingGrounds/surrounded"
+msgstr "Surrounded"
+
+msgid "unnatural/campaigns/provingGrounds/tea_brewing"
+msgstr "Tea brewing"
+
+msgid "unnatural/campaigns/provingGrounds/vassalage"
+msgstr "Vassalage"
 
 msgid "unnatural/campaigns/siliconLife"
-msgstr "Silicon Life"
+msgstr "Silicon life"
 
 msgid "unnatural/chat/chat"
 msgstr "Chat"
@@ -323,6 +350,9 @@ msgstr "Pause {0}"
 
 msgid "unnatural/commonGame/paused"
 msgstr "Paused"
+
+msgid "unnatural/commonGame/poorConnection"
+msgstr "Poor connection"
 
 msgid "unnatural/commonGame/resourcesOverview"
 msgstr "Resources overview {0}"
