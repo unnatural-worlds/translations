@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: unnatural-worlds\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI\n"
+"PO-Revision-Date: 2027-01-01 15:31\n"
+"Last-Translator: translations <translations@unnatural-worlds.com>\n"
+"Language-Team: Czech\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs_CZ\n"
+"X-Crowdin-SourceKey: msgstr\n"
+"Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;\n"
+"X-Crowdin-Project: unnatural-worlds\n"
+"X-Crowdin-Project-ID: 677934\n"
+"X-Crowdin-Language: cs\n"
+"X-Crowdin-File: /maps/texts/extra.pot\n"
+"X-Crowdin-File-ID: 143\n"
+
+msgid "mission/researching.proto/description"
+msgstr "Spotřebovává rafinovaný aether pro údržbu chyceného tvora v nádrži."
+
+msgid "mission/researching.proto/title"
+msgstr "Zkoumání"
+
+msgid "mission/refined_aether.proto/description"
+msgstr "Aether připraven pro jednodušší přepravu."
+
+msgid "mission/refined_aether.proto/title"
+msgstr "Rafinovaný aether"
+
+msgid "mission/research_token.proto/description"
+msgstr "Dokončený výzkum ze zachyceného tvora."
+
+msgid "mission/research_token.proto/title"
+msgstr "Výzkumný token"
+
+msgid "mission/refining.proto/description"
+msgstr "Připravuje aether pro snadnější přepravu."
+
+msgid "mission/refining.proto/title"
+msgstr "Rafinace aetheru"
+
+msgid "mission/brewing.proto/description"
+msgstr "Konzervuje listy pro výrobu lahodného čaje."
+
+msgid "mission/brewing.proto/title"
+msgstr "Čajové lístky"
+
+msgid "mission/tea.proto/description"
+msgstr "Lístky lahodného čaje."
+
+msgid "mission/tea.proto/title"
+msgstr "Čaj"
+
+msgid "mission/charging.proto/description"
+msgstr "Připravuje náboj pro mozkovar."
+
+msgid "mission/charging.proto/title"
+msgstr "Nabíjení"
+
+msgid "mission/frying_charge.proto/description"
+msgstr "Náboj pro mozkovar."
+
+msgid "mission/frying_charge.proto/title"
+msgstr "Varný náboj"
+
+msgid "mission/frying_token.proto/description"
+msgstr "Token dokončeného mozkovaru."
+
+msgid "mission/frying_token.proto/title"
+msgstr "Varný token"
+
+msgid "mission/frying.proto/description"
+msgstr "Používá náboj na aktivaci mozkovaru."
+
+msgid "mission/frying.proto/title"
+msgstr "Var"
+
+msgid "mission/charger.proto/description"
+msgstr "Připravuje náboj pro mozkovar."
+
+msgid "mission/charger.proto/title"
+msgstr "Nabíječ"
+
