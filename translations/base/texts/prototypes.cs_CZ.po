@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unnatural-worlds\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI\n"
-"PO-Revision-Date: 2026-10-18 00:47\n"
+"PO-Revision-Date: 2027-01-01 15:31\n"
 "Last-Translator: translations <translations@unnatural-worlds.com>\n"
 "Language-Team: Czech\n"
 "MIME-Version: 1.0\n"
@@ -327,6 +327,12 @@ msgstr "Získáno z vlastních jednotek umírajících v hrdinských útocích."
 msgid "unnatural/base/resources/experience.proto/title"
 msgstr "Zkušenosti"
 
+msgid "unnatural/base/scavengers/buildings/turret.proto/description"
+msgstr "Základní střílna."
+
+msgid "unnatural/base/scavengers/buildings/turret.proto/title"
+msgstr "Střílna"
+
 msgid "unnatural/base/technocracy/buildings/air_factory.proto/description"
 msgstr "Vyrábí plovoucí a vznášející se stroje."
 
@@ -338,12 +344,6 @@ msgstr "Poskytuje vyztužené brnění všem jednotkám a budovám."
 
 msgid "unnatural/base/technocracy/buildings/armory.proto/title"
 msgstr "Zbrojnice"
-
-msgid "unnatural/base/technocracy/buildings/arsenal.proto/description"
-msgstr "Poskytuje větší poškození všem jednotkám a budovám."
-
-msgid "unnatural/base/technocracy/buildings/arsenal.proto/title"
-msgstr "Arzenál"
 
 msgid "unnatural/base/technocracy/buildings/bots_factory.proto/description"
 msgstr "Produkuje dvojnohé a vícenohé roboty."
@@ -470,6 +470,12 @@ msgstr "Prodávat aether"
 
 msgid "unnatural/base/technocracy/recipes/sell_aether.proto/title"
 msgstr "Prodávat aether"
+
+msgid "unnatural/base/technocracy/recipes/sell_experience.proto/description"
+msgstr "Prodávat zkušenosti"
+
+msgid "unnatural/base/technocracy/recipes/sell_experience.proto/title"
+msgstr "Prodávat zkušenosti"
 
 msgid "unnatural/base/technocracy/recipes/sell_metal.proto/description"
 msgstr "Prodávat kov"

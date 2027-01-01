@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unnatural-worlds\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI\n"
-"PO-Revision-Date: 2026-10-18 01:26\n"
+"PO-Revision-Date: 2027-01-01 15:31\n"
 "Last-Translator: translations <translations@unnatural-worlds.com>\n"
 "Language-Team: Czech\n"
 "MIME-Version: 1.0\n"
@@ -232,14 +232,35 @@ msgstr "Další mise\n"
 msgid "unnatural/campaigns/campaigns"
 msgstr "Kampaně"
 
-msgid "unnatural/campaigns/complete"
-msgstr "Dokončené"
-
 msgid "unnatural/campaigns/demo"
 msgstr "Demo"
 
 msgid "unnatural/campaigns/madProtocol"
 msgstr "V.Z.D. Protokol"
+
+msgid "unnatural/campaigns/missions/complete"
+msgstr "Dokončené"
+
+msgid "unnatural/campaigns/missions/duration"
+msgstr "Trvání:"
+
+msgid "unnatural/campaigns/missions/kills"
+msgstr "Zabití:"
+
+msgid "unnatural/campaigns/missions/losses"
+msgstr "Ztráty:"
+
+msgid "unnatural/campaigns/missions/score"
+msgstr "Skóre:"
+
+msgid "unnatural/campaigns/missions/totalAttempts"
+msgstr "Celkem pokusů:"
+
+msgid "unnatural/campaigns/missions/totalDuration"
+msgstr "Celkové trvání:"
+
+msgid "unnatural/campaigns/missions/unsuccessful"
+msgstr "Neúspěšné"
 
 msgid "unnatural/campaigns/play"
 msgstr "Hrát"
@@ -247,11 +268,35 @@ msgstr "Hrát"
 msgid "unnatural/campaigns/provingGrounds"
 msgstr "Zkušební bojiště"
 
+msgid "unnatural/campaigns/provingGrounds/aether_must_flow"
+msgstr "Aether musí protékat"
+
+msgid "unnatural/campaigns/provingGrounds/brainfryer"
+msgstr "Mozkovar"
+
+msgid "unnatural/campaigns/provingGrounds/disturbed_core"
+msgstr "Narušené jádro"
+
+msgid "unnatural/campaigns/provingGrounds/em_field"
+msgstr "EM pole"
+
+msgid "unnatural/campaigns/provingGrounds/fertile_grounds"
+msgstr "Úrodná pole"
+
+msgid "unnatural/campaigns/provingGrounds/gladiator_games"
+msgstr "Gladiátorské hry"
+
+msgid "unnatural/campaigns/provingGrounds/surrounded"
+msgstr "V Obklíčení"
+
+msgid "unnatural/campaigns/provingGrounds/tea_brewing"
+msgstr "Čajovník"
+
+msgid "unnatural/campaigns/provingGrounds/vassalage"
+msgstr "Vazalství"
+
 msgid "unnatural/campaigns/siliconLife"
 msgstr "Křemíkový život"
-
-msgid "unnatural/campaigns/unsuccessful"
-msgstr "Neúspěšné"
 
 msgid "unnatural/chat/chat"
 msgstr "Zprávy"
@@ -289,6 +334,9 @@ msgstr "Poražený"
 msgid "unnatural/commonGame/diplomacy"
 msgstr "Diplomacie {0}"
 
+msgid "unnatural/commonGame/earlyAccessVersion"
+msgstr "Verze pro předběžný přístup "
+
 msgid "unnatural/commonGame/freeDevelopmentPreview"
 msgstr "Bezplatný náhled vývoje "
 
@@ -307,8 +355,14 @@ msgstr "Pauza {0}"
 msgid "unnatural/commonGame/paused"
 msgstr "Pozastaveno"
 
+msgid "unnatural/commonGame/poorConnection"
+msgstr "Slabé připojení"
+
 msgid "unnatural/commonGame/resourcesOverview"
 msgstr "Přehled surovin {0}"
+
+msgid "unnatural/commonGame/unitsCapacityLimit"
+msgstr "Omezení kapacity jednotek"
 
 msgid "unnatural/commonGame/unitsOverview"
 msgstr "Přehled jednotek {0}"
@@ -472,6 +526,9 @@ msgstr "Konvertování mapy"
 msgid "unnatural/editor/decorations"
 msgstr "Výzdoba"
 
+msgid "unnatural/editor/decorationsProperties"
+msgstr "Vlastnosti dekorací"
+
 msgid "unnatural/editor/decorationsWithKeybind"
 msgstr "Výzdoba {0}"
 
@@ -564,6 +621,36 @@ msgstr "Mapa byla úspěšně uložena."
 
 msgid "unnatural/editor/markers"
 msgstr "Značky"
+
+msgid "unnatural/editor/markers/addBase"
+msgstr "Přidat základnu"
+
+msgid "unnatural/editor/markers/addCameraPosition"
+msgstr "Přidat kameru zaměřující se na bod terénu"
+
+msgid "unnatural/editor/markers/addCameraTransform"
+msgstr "Přidat kameru s přesným pohledem"
+
+msgid "unnatural/editor/markers/addMapPosition"
+msgstr "Přidat pozici mapy (bod zájmu)"
+
+msgid "unnatural/editor/markers/duration"
+msgstr "Trvání"
+
+msgid "unnatural/editor/markers/name"
+msgstr "Název"
+
+msgid "unnatural/editor/markers/preview"
+msgstr "Náhled"
+
+msgid "unnatural/editor/markers/reset"
+msgstr "Resetovat"
+
+msgid "unnatural/editor/markers/smooth"
+msgstr "Hladký"
+
+msgid "unnatural/editor/markersProperties"
+msgstr "Vlastnosti značek"
 
 msgid "unnatural/editor/markersWithKeybind"
 msgstr "Značky {0}"
@@ -724,6 +811,9 @@ msgstr "Načíst"
 msgid "unnatural/gameMenu/pause"
 msgstr "Pauza"
 
+msgid "unnatural/gameMenu/resume"
+msgstr "Pokračovat"
+
 msgid "unnatural/gameMenu/save"
 msgstr "Uložit"
 
@@ -799,12 +889,6 @@ msgstr "Uložit kameru {0}"
 msgid "unnatural/key/cameraStore/useCamera"
 msgstr "Použít kameru {0}"
 
-msgid "unnatural/key/cinematic/cameraControls"
-msgstr "Ovládání kamery"
-
-msgid "unnatural/key/cinematic/cameraControlsKeys"
-msgstr "WSADEQ, Mmb"
-
 msgid "unnatural/key/cinematic/deleteWaypoint"
 msgstr "Smazat waypoint"
 
@@ -817,8 +901,32 @@ msgstr "Vložit waypoint před"
 msgid "unnatural/key/cinematic/jumpTimestamp"
 msgstr "Přejít na časovou značku"
 
+msgid "unnatural/key/cinematic/moveBackwards"
+msgstr "Pohyb dozadu"
+
+msgid "unnatural/key/cinematic/moveDown"
+msgstr "Pohyb dolů"
+
+msgid "unnatural/key/cinematic/moveForward"
+msgstr "Pohyb vpřed"
+
+msgid "unnatural/key/cinematic/moveLeft"
+msgstr "Pohyb vlevo"
+
+msgid "unnatural/key/cinematic/moveRight"
+msgstr "Pohyb vpravo"
+
+msgid "unnatural/key/cinematic/moveUp"
+msgstr "Pohyb nahoru"
+
 msgid "unnatural/key/cinematic/overwriteWaypoint"
 msgstr "Přepsat waypoint"
+
+msgid "unnatural/key/cinematic/rollLeft"
+msgstr "Otočit doleva"
+
+msgid "unnatural/key/cinematic/rollRight"
+msgstr "Otočit doprava"
 
 msgid "unnatural/key/cinematic/saveTimestamp"
 msgstr "Uložit časovou značku"
@@ -846,6 +954,9 @@ msgstr "Zahájit průlet"
 
 msgid "unnatural/key/cinematic/toggleCinematicMode"
 msgstr "Přepnout kinematický režim"
+
+msgid "unnatural/key/cinematic/turning"
+msgstr "Otáčení"
 
 msgid "unnatural/key/constructions/cancelMenu"
 msgstr "Zrušit nabídku"
@@ -877,14 +988,23 @@ msgstr "Zobrazit sousedské dlaždice"
 msgid "unnatural/key/debug/showUnitsPaths"
 msgstr "Zobrazit cesty jednotek"
 
+msgid "unnatural/key/editorMarkers/destroy"
+msgstr "Smazat"
+
+msgid "unnatural/key/editorMarkers/move"
+msgstr "Přesunout"
+
+msgid "unnatural/key/editorMarkers/selection"
+msgstr "Vybrat"
+
 msgid "unnatural/key/editorScreen/decorations"
 msgstr "Výzdoba"
 
 msgid "unnatural/key/editorScreen/doodads"
 msgstr "Doodads"
 
-msgid "unnatural/key/editorScreen/doodadsProperties"
-msgstr "Doodads vlastnosti"
+msgid "unnatural/key/editorScreen/editProperties"
+msgstr "Upravit vlastnosti"
 
 msgid "unnatural/key/editorScreen/markers"
 msgstr "Značky"
@@ -930,6 +1050,9 @@ msgstr "Vysoká priorita"
 
 msgid "unnatural/key/orders/loadResource"
 msgstr "Naložit surovinu"
+
+msgid "unnatural/key/orders/move"
+msgstr "Přesunout"
 
 msgid "unnatural/key/orders/normalPriority"
 msgstr "Normální priorita"
@@ -1176,6 +1299,16 @@ msgstr "Nemusí být reprezentativní pro konečný výrobek."
 
 msgid "unnatural/mainMenu/developmentPreview/thisFreeVersionWasMadeAvailable"
 msgstr "Tato verze hry je poskytována za účelem ověření technické funkčnosti a sbírání zpětné vazby."
+
+msgid "unnatural/mainMenu/earlyAccess/earlyAccess"
+msgstr "Předběžný přístup"
+
+msgid "unnatural/mainMenu/earlyAccess/theGameIsInActiveDevelopment"
+msgstr "Tato hra je v aktivním vývoji.\n"
+"Další funkce a obsah jsou naplánovány pro budoucí aktualizace."
+
+msgid "unnatural/mainMenu/earlyAccess/yourFeedbackIsAppreciated"
+msgstr "Vaše zpětná vazba je vítaná."
 
 msgid "unnatural/mainMenu/linux/linuxVersion"
 msgstr "Verze pro Linux"
@@ -1619,12 +1752,6 @@ msgstr "Povolit FXAA:"
 msgid "unnatural/options/graphics/enableFxaa/description"
 msgstr "Fast approximate anti-aliasing (vyhlazuje hrany)."
 
-msgid "unnatural/options/graphics/enableParticles"
-msgstr "Povolit částice:"
-
-msgid "unnatural/options/graphics/enableParticles/description"
-msgstr "Efekty střelby, krve a výbuchů."
-
 msgid "unnatural/options/graphics/enableVsync"
 msgstr "Povolit v-sync:"
 
@@ -1654,6 +1781,9 @@ msgstr "Vysoká kvalita map:"
 
 msgid "unnatural/options/graphics/highQualityMaps/description"
 msgstr "Zobrazit všechny detaily v mapě."
+
+msgid "unnatural/options/graphics/particlesQuality"
+msgstr "Kvalita částic:"
 
 msgid "unnatural/options/graphics/quality/high"
 msgstr "Vysoká"
@@ -1844,6 +1974,12 @@ msgstr "Názvy zobrazené přes ikony jednotek/surovin."
 msgid "unnatural/options/userInterface/tooltipDelay"
 msgstr "Prodleva zobrazení nápovědy:"
 
+msgid "unnatural/options/userInterface/topbarCenter"
+msgstr "Vycentrovat horní panel:"
+
+msgid "unnatural/options/userInterface/topbarCenter/description"
+msgstr "Posune panel s menu a surovinami do středu obrazovky."
+
 msgid "unnatural/orderTypeEnum/fight"
 msgstr "Boj"
 
@@ -1912,6 +2048,9 @@ msgstr "Čas GPU (prům. | špička):"
 
 msgid "unnatural/performanceTooltip/mainThreadUtilization"
 msgstr "Využití hlavního vlákna:"
+
+msgid "unnatural/performanceTooltip/networkQuality"
+msgstr "Kvalita sítě:"
 
 msgid "unnatural/performanceTooltip/networkUpDown"
 msgstr "Síť (nahoru | dolů):"
@@ -2080,6 +2219,9 @@ msgstr "Pořadí"
 
 msgid "unnatural/ranked/ranked"
 msgstr "Žebříčky"
+
+msgid "unnatural/ranked/requiresLevel5"
+msgstr "Vyžaduje 5. úroveň."
 
 msgid "unnatural/ranked/results/date"
 msgstr "Datum"
@@ -2392,6 +2534,13 @@ msgstr "Tajnosti"
 
 msgid "unnatural/sessionConfig/secrets/tooltip"
 msgstr "Skryje nepřítelské ukazatele životů a recepty."
+
+msgid "unnatural/sessionConfig/unitsCapacity"
+msgstr "Kapacita jednotek"
+
+msgid "unnatural/sessionConfig/unitsCapacity/tooltip"
+msgstr "Omezení celkového počtu jednotek dohromady za všechny hráče.\n"
+"Veškerá výroba a recepty jsou pozastaveny při dosažení limitu."
 
 msgid "unnatural/sessionMap/noMap"
 msgstr "Žádná mapa"
